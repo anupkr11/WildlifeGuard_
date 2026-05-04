@@ -101,12 +101,6 @@ It provides information about wildlife species, conservation programs, blogs, vo
 
 ---
 
-## 🌍 Live Demo
-
-- **Frontend (Vercel):** https://wildlife-guard.vercel.app/  
-- **Backend API (Render):** https://wildlifeguard.onrender.com  
-
----
 
 ## 📌 Features
 
