@@ -7,7 +7,7 @@ It provides information about wildlife species, conservation programs, blogs, vo
 
 ## 🌍 Live Demo
 
-- **Frontend (Vercel):** https://wildlifeguard.vercel.app  
+- **Frontend (Vercel):** https://wildlife-guard-6rmu.vercel.app/ 
 - **Backend API (Render):** https://wildlifeguard-backend.onrender.com/
 Note - https://wildlifeguard-backend.onrender.com/wildlife (for wildlife data)
        https://wildlifeguard-backend.onrender.com/blog (for blog data)
