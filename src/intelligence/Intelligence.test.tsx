@@ -34,8 +34,9 @@ test("submits coordinates and notes without requiring computer vision",async()=>
 test("denied reviewers cannot see the queue",async()=>{
   vi.stubGlobal("fetch",vi.fn(async()=>new Response("",{status:401})));
   render(<Review/>);
-  fireEvent.change(screen.getByLabelText("Private review token"),{target:{value:"invalid"}});
+  fireEvent.change(screen.getByLabelText("Username"),{target:{value:"staff"}});
+  fireEvent.change(screen.getByLabelText("Password"),{target:{value:"invalid"}});
   fireEvent.click(screen.getByText("Open queue"));
-  await screen.findByText(/Invalid token/);
+  await screen.findByText(/Invalid credentials/);
   expect(screen.queryByText("Private queue")).toBeNull();
 });
