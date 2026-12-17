@@ -15,6 +15,16 @@ It provides information about wildlife species, conservation programs, blogs, vo
 
 ---
 
+## Wildlife intelligence · [Field Desk](https://wildlife-guard-6rmu.vercel.app/intelligence)
+
+Report an incident with an optional photo and GPS coordinates. Run COCO-SSD locally on demand, then send the evidence for review. The private queue shows duplicate candidates, matched phrases, a decision log and live updates. The public Leaflet map shows coarse areas after three verified reports.
+
+**Try the demo** — Open Field Desk → Explore sample data → choose a map cell. The fictional examples stay separate from live records.
+
+**Measured result** — A seasonal ridge model trained on [NYC Parks animal response records](https://data.cityofnewyork.us/d/fuhs-xmg2) with [Open-Meteo weather](https://open-meteo.com/) achieved 3.62 reports/week mean absolute error against 4.00 for a rolling average over 51 held-out weeks. This measures New York response volume. Local conflicts are modelled separately.
+
+[Run locally and test](FIELD_DESK.md) · [Backend and benchmark reproduction](https://github.com/anupkr11/WildlifeGuard-backend)
+
 ## 📌 Features
 
 ### 🦁 Wildlife Module
