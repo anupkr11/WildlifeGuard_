@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
@@ -10,12 +11,14 @@ import ProgramDetails from "./pages/ProgramDetails";
 import Blog from "./pages/Blog";
 import NotFound from "./pages/NotFound";
 
+const Intelligence = lazy(() => import('./intelligence/Intelligence'));
 function App() {
   return (
     <>
       <Header />
 
       <Routes>
+        <Route path="/intelligence" element={<Suspense fallback={<p>Loading field desk…</p>}><Intelligence /></Suspense>} />
         <Route path="/" element={<LandingPage />} />
         <Route path="/wildlife" element={<Wildlife />} />
         <Route path="/join-team" element={<JoinTeam />} />
@@ -32,3 +35,4 @@ function App() {
 }
 
 export default App;
+
