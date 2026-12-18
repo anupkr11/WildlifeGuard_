@@ -28,3 +28,13 @@ Run npm test -- --run and npm run build in the frontend. Run node --import tsx -
 ## Boundaries
 
 This is a prototype. A weighted mean estimates report volume for sparse areas. Eligible areas also evaluate a seasonal model with lagged weather. The separate NYC response benchmark is not field validation for local conflicts. Map tiles come from OpenStreetMap and reflect the viewport. Never use the map as a safety advisory. Before public rollout, configure HTTPS, retention and abuse controls, and evaluate errors on time-separated local data.
+
+## Satellite forest change
+
+Open /intelligence#forest. Each fixed 640 × 384 window covers 0.16° longitude and 0.096° latitude. Coordinates are shown under Method and included in CSV exports. These samples do not describe entire administrative regions.
+
+The browser reads two aligned byte planes, canopy percentage in 2000 and first recorded loss year (1–25, or zero for no loss). It weights each qualifying pixel by its WGS84 area at row centre. Gross loss divided by baseline area is the selected percentage. The default minimum canopy is 30%. Changing the year range affects the loss overlay, chart highlights, metrics and export. The composite dates remain fixed. No net change, cause, regrowth or legal status is inferred. Review thresholds are local UI alerts.
+
+Reproduce from the frontend root with Python 3.11, rasterio, Pillow and NumPy installed. Run python scripts/forest.py. The extractor reads selected strips of [Hansen et al., UMD GLAD Global Forest Change v1.13](https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It caches raw NumPy arrays locally, crops and repacks the two data layers, and applies a shared percentile stretch per pair of composites using SWIR1, near infrared and red. Use a fresh cache if changing windows. No Python service or paid inference is required at runtime.
+
+Run npm test -- --run to check the three packaged windows and calculation edge cases.

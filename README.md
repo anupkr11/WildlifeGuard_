@@ -15,6 +15,16 @@ It provides information about wildlife species, conservation programs, blogs, vo
 
 ---
 
+## [Satellite forest change](https://wildlife-guard-6rmu.vercel.app/intelligence#forest)
+
+Compare circa-2000 and circa-2025 Landsat imagery in three selected windows in Meghalaya, Singrauli and Rondônia. Drag the divider, toggle the orange loss layer, choose a year range and export annual loss in hectares. Review thresholds are adjustable.
+
+| Meghalaya window around 2000 | Same window around 2025 |
+| --- | --- |
+| ![Meghalaya composite around 2000](public/forest/meghalaya-2000.webp) | ![Meghalaya composite around 2025](public/forest/meghalaya-2025.webp) |
+
+Source · [Hansen et al., UMD GLAD Global Forest Change v1.13](https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped, contrast-stretched false-colour composites and derived loss estimates. Tree-cover loss may be temporary. [Method and reproducibility](FIELD_DESK.md#satellite-forest-change).
+
 ## Wildlife intelligence · [Field Desk](https://wildlife-guard-6rmu.vercel.app/intelligence)
 
 Report an incident with an optional photo and GPS coordinates. Run COCO-SSD locally on demand, then send the evidence for review. The private queue shows duplicate candidates, matched phrases, a decision log and live updates. The public Leaflet map shows coarse areas after three verified reports.
@@ -113,3 +123,4 @@ Report an incident with an optional photo and GPS coordinates. Run COCO-SSD loca
 - 📧 Email: anup94622@gmail.com
 
 🔗 GitHub: https://github.com/anupkr11
+
