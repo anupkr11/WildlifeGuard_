@@ -1,13 +1,14 @@
+import ForestWatch from './ForestWatch';
 import { useState } from "react";
-import { Map, ShieldCheck, NotebookPen } from "lucide-react";
+import { Map, Trees, ShieldCheck, NotebookPen } from "lucide-react";
 import Report from "./Report";
 import Risk from "./Risk";
 import Review from "./Review";
 import "./desk.css";
 
-const tabs = [["Outlook",Map],["Report",NotebookPen],["Review",ShieldCheck]] as const;
+const tabs = [["Outlook",Map],["Forest change",Trees],["Report",NotebookPen],["Review",ShieldCheck]] as const;
 export default function Intelligence(){
-  const [tab,setTab] = useState("Outlook");
+  const [tab,setTab] = useState(location.hash==="#forest"?"Forest change":"Outlook");
   return <main className="desk bg-[#f2f5ef] text-[#143c32] pb-20 min-h-screen">
     <div className="bg-[#103e32] text-white"><div className="max-w-6xl mx-auto px-5 pt-12 pb-20">
       <span className="uppercase text-xs tracking-[.24em] text-lime-200 font-bold">Wildlife intelligence</span>
@@ -18,7 +19,8 @@ export default function Intelligence(){
         onClick={()=>setTab(title)}><Icon size={16}/>{title}</button>)}</nav>
     </div></div>
     <div className="max-w-6xl mx-auto px-4 -mt-12">
-      {tab==="Outlook"?<Risk/>:tab==="Review"?<Review/>:<Report/>}
+      {tab==="Forest change"?<ForestWatch/>:tab==="Outlook"?<Risk/>:tab==="Review"?<Review/>:<Report/>}
     </div>
   </main>
 }
+
